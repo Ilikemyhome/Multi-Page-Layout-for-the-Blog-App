@@ -1,0 +1,5 @@
+{
+  "name": "Blog Remix App",
+  "description": "Static asset to satisfy Chrome DevTools app-specific probe.",
+  "version": "1.0.0"
+}
